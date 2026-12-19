@@ -31,6 +31,30 @@ Inspectors had to find rust, debris, ponding and structural damage by eye. I tra
 ![MCP](https://img.shields.io/badge/MCP-1C1C1C?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1C1C1C?style=for-the-badge&logo=fastapi&logoColor=white)
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C1C1C?style=for-the-badge&logo=postgresql&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-1C1C1C?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-1C1C1C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1C1C1C?style=for-the-badge&logo=huggingface&logoColor=white)
+
+![Pinecone](https://img.shields.io/badge/Pinecone-1C1C1C?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-1C1C1C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-1C1C1C?style=for-the-badge&logo=neo4j&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-1C1C1C?style=for-the-badge)
+![Chroma](https://img.shields.io/badge/Chroma-1C1C1C?style=for-the-badge)
+
+![DeepEval](https://img.shields.io/badge/DeepEval-1C1C1C?style=for-the-badge)
+![RAGAS](https://img.shields.io/badge/RAGAS-1C1C1C?style=for-the-badge)
+![Langfuse](https://img.shields.io/badge/Langfuse-1C1C1C?style=for-the-badge)
+
+![OpenCV](https://img.shields.io/badge/OpenCV-1C1C1C?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-1C1C1C?style=for-the-badge&logo=yolo&logoColor=white)
+![RF-DETR](https://img.shields.io/badge/RF--DETR-1C1C1C?style=for-the-badge)
+
+![Docker](https://img.shields.io/badge/Docker-1C1C1C?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1C1C1C?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-1C1C1C?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1C1C1C?style=for-the-badge&logo=googlecloud&logoColor=white)
+
 - **Languages:** Python, SQL
 - **LLMs and agents:** LangChain, LangGraph, LlamaIndex, MCP, RAG, Text-to-SQL, Prompt Engineering
 - **Fine-tuning:** PyTorch, Hugging Face, LoRA/QLoRA (PEFT)
