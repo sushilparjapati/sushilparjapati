@@ -25,6 +25,12 @@ Inspectors had to find rust, debris, ponding and structural damage by eye. I tra
 
 ## Stack
 
+![Python](https://img.shields.io/badge/Python-1C1C1C?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1C1C1C?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1C1C1C?style=for-the-badge&logo=fastapi&logoColor=white)
+
 - **Languages:** Python, SQL
 - **LLMs and agents:** LangChain, LangGraph, LlamaIndex, MCP, RAG, Text-to-SQL, Prompt Engineering
 - **Fine-tuning:** PyTorch, Hugging Face, LoRA/QLoRA (PEFT)
